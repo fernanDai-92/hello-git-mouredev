@@ -72,7 +72,8 @@
 * joaquinpolom
 * cepedajd
 * robertofernangar
-* Cervereta 
+* Cervereta
+* FernanDai
 * Tecfer
 * sarismejiasanchez
 * crpegonz
